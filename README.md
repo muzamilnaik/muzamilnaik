@@ -98,4 +98,3 @@ Currently improving my skills in SQL and advanced Data Science workflows.
 
 
 ---
-<img width="1912" height="982" alt="image" src="https://github.com/user-attachments/assets/ecb4747b-d31b-4cda-ac32-c7b691c83049" />
