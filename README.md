@@ -93,6 +93,7 @@ Currently improving my skills in SQL and advanced Data Science workflows.
 
 ## Connect With Me
 
+- ORCID: https://orcid.org/0009-0006-9522-2539
 - LinkedIn: https://www.linkedin.com/in/muzamilnaik/
 - Email: naikmuzamil06@gmail.com
 
