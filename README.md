@@ -2,7 +2,7 @@
 
 ##  Data Science Student | Machine Learning | Python | SQL 
 
-![](https://komarev.com/ghpvc/?username=muzailnaik&color=blue)
+![](https://komarev.com/ghpvc/?username=muzamilnaik&color=blue)
 
 📍 Sopore, Jammu & Kashmir
 
