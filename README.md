@@ -1,8 +1,7 @@
 # Hi there 👋, I'm Muzamil Naik
 
-##  Data Science Student | Machine Learning | Python | SQL 
+##  Data Science Student | Machine Learning | Applied Research 
 
-![](https://komarev.com/ghpvc/?username=muzamilnaik&color=blue)
 
 📍 Sopore, Jammu & Kashmir
 
@@ -46,10 +45,6 @@ Currently improving my skills in SQL and advanced Data Science workflows.
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=muzamilnaik&layout=compact&theme=tokyonight&hide_border=true)
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=muzamilnaik&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D)
-
-![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=muzamilnaik&theme=tokyo-night)
-
-
 
 
 ---
